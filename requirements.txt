@@ -1,7 +1,7 @@
-torch==2.3.1
-torchaudio==2.3.1+cu118
-torchmetrics==0.10.3
-torchvision==0.18.1
+torch==2.9.1
+torchaudio
+torchmetrics
+torchvision
 transformers==4.43.4
 evaluate==0.4.2
 openai==1.37.0
